@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/abishek003-tech/leetcode-solutions/tree/master/0001-two-sum) |
 | [0046-permutations](https://github.com/abishek003-tech/leetcode-solutions/tree/master/0046-permutations) |
 | [0074-search-a-2d-matrix](https://github.com/abishek003-tech/leetcode-solutions/tree/master/0074-search-a-2d-matrix) |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/abishek003-tech/leetcode-solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1480-running-sum-of-1d-array](https://github.com/abishek003-tech/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1512-number-of-good-pairs](https://github.com/abishek003-tech/leetcode-solutions/tree/master/1512-number-of-good-pairs) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/abishek003-tech/leetcode-solutions/tree/master/2798-number-of-employees-who-met-the-target) |
@@ -39,4 +40,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1512-number-of-good-pairs](https://github.com/abishek003-tech/leetcode-solutions/tree/master/1512-number-of-good-pairs) |
+## Sorting
+|  |
+| ------- |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/abishek003-tech/leetcode-solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/abishek003-tech/leetcode-solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 <!---LeetCode Topics End-->
